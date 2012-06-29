@@ -27,8 +27,11 @@ If some library can't be found, edit D:/ffd/FeatureDetection/initial_cache.cmake
 
 #### Installing of the windows dependencies
 CMake: Install cmake from here: http://www.cmake.org/cmake/resources/software.html.
+
 Boost: Download the newest boost binaries (win32) here: http://www.boostpro.com/download/ and install everything.
+
 OpenCV: Possibility 1: Download the latest OpenCV win binaries here: http://sourceforge.net/projects/opencvlibrary/files/ and install (Note: not tested. I used possibility 2)
+
 Possibility 2: Follow the manual installation here (compile OpenCV by yourself): http://opencv.willowgarage.com/wiki/InstallGuide
 
 C:\opencvsvn\build\bin\{Debug}|{Release} needs to be in system-path (or copy the libs to .exe dir).
