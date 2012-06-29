@@ -38,4 +38,5 @@ C:\opencvsvn\build\bin\{Debug}|{Release} needs to be in system-path (or copy the
 
 ### Dependencies
 libFeatureDetection needs Matlab (libmat, libmx) and OpenCV (core, imgproc, highgui).
+
 ffpDetectApp needs Matlab (libmat, libmx) and OpenCV (core, imgproc, highgui) and boost (boost_program_options).
