@@ -44,3 +44,6 @@ libTracking needs libFeatureDetection (and therefore Matlab and OpenCV).
 ffpDetectApp needs Matlab (libmat, libmx) and OpenCV (core, imgproc, highgui) and boost (boost_program_options).
 
 faceTrackingApp needs libTracking, libFeatureDetection, Matlab (libmat), OpenCV (core, highgui) and boost (system, filesystem).
+
+### Random notes
+git-cola is a nice git-GUI for linux.
