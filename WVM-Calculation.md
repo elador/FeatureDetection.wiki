@@ -6,7 +6,9 @@ hierarchicalThresholdsFromFile ist pro vektor anders (der ausgangswert wird gesp
 
 Wenn man jetzt während dem Betrieb limitReliabilityFilter ändert (über den setter), wird hierarchicalThresholds[0-280] geupdated auf hierarchicalThresholdsFromFile[0-280] + limitReliabilityFilter
 
-===============
+
+***
+
 
 Die Hyperplan-dist bei der SVM ist 
 dist = sum (kernel * ...) + b
