@@ -24,10 +24,10 @@ If you only want to build certain libraries, you can do: `./bootstrap.sh --show-
 
 ## Maybe add those to the runtime path
 Path:
-C:\opencv\bin\Release;
-C:\opencv\bin\Debug;
-C:\boost\install\lib\;
-C:\Program Files\MATLAB\R2012b\bin\win64
+* C:\opencv\bin\Release;
+* C:\opencv\bin\Debug;
+* C:\boost\install\lib\;
+* C:\Program Files\MATLAB\R2012b\bin\win64
 
 Probably: (System path)
 C:\Program Files\HDF_Group\HDF5\1.8.10\bin
