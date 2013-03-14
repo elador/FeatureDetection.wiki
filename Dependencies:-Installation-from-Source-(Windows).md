@@ -20,11 +20,13 @@
 If you only want to build certain libraries, you can do: `./bootstrap.sh --show-libraries` or  `./bootstrap.sh --with-libraries=program_options,filesystem,system,random`
 1. 32-bit: `.\b2 -j5 --build-type=complete --prefix=C:\boost\install32\ --exec-prefix=C:\boost\install32\ --libdir=C:\boost\install32\lib\ --build-dir=C:\boost\build32\ install`
 1. 64-bit: `.\b2 -j5 architecture=x86 address-model=64 --build-type=complete --prefix=C:\boost\install\ --exec-prefix=C:\boost\install\ --libdir=C:\boost\install\lib\ --build-dir=C:\boost\build\ install`
+1. Finished!
 
+## Maybe add those to the runtime path
 Path:
-D:\opencv\bin\Release;
-D:\opencv\bin\Debug;
-D:\boost\install\lib\;
+C:\opencv\bin\Release;
+C:\opencv\bin\Debug;
+C:\boost\install\lib\;
 C:\Program Files\MATLAB\R2012b\bin\win64
 
 Probably: (System path)
@@ -35,8 +37,10 @@ C:\Program Files\HDF_Group\HDF5\1.8.10\bin
 Lx: evtl sudo apt-get install python-dev (or dont build boost.python), sudo apt-get install libbz2-dev
 Linux: 	./b2 -j5 architecture=x86 address-model=64 --layout=tagged/versioned --build-type=complete --prefix=/home/patrik/boost/install/ --exec-prefix=/home/patrik/boost/install/ --libdir=/home/patrik/boost/install/lib/ --build-dir=/home/patrik/boost/build/ install
 
-# 64bit cmd?	#"C:\Program Files\Microsoft SDKs\Windows\v7.1\Bin\setenv.cmd"  /Release  /x64 ?
-#maybe toolset=msvc-11.0
-#if 32 & 64 in one folder doesnt work (FindXXX searches always in \bin\...?) then do 2 folder like in opencv install32/64
+64bit cmd? "C:\Program Files\Microsoft SDKs\Windows\v7.1\Bin\setenv.cmd"  /Release  /x64 ?
+
+maybe toolset=msvc-11.0
+
+if 32 & 64 in one folder doesnt work (FindXXX searches always in \bin\...?) then do 2 folder like in opencv install32/64
 
 What goes where: #.\b2 -j5 architecture=x86 address-model=64 --build-type=complete --prefix=C:\boostp\archindep\ --exec-prefix=C:\boostp\archdep\ --libdir=C:\boostp\archdep\x64\ --includedir=C:\boostp\archindep\include\ --build-dir=C:\boostp\tmpbuilddir\ install
