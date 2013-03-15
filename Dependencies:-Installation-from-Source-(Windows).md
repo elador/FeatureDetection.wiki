@@ -22,14 +22,13 @@ If you only want to build certain libraries, you can do: `./bootstrap.sh --show-
 1. 64-bit: `.\b2 -j5 architecture=x86 address-model=64 --build-type=complete --prefix=C:\boost\install\ --exec-prefix=C:\boost\install\ --libdir=C:\boost\install\lib\ --build-dir=C:\boost\build\ install` (Note: maybe add --without-python)
 1. Finished!
 
-## Maybe add those to the runtime path
+## Add those to the runtime path
 Path:
-* C:\opencv\bin\Release;
-* C:\opencv\bin\Debug;
+* C:\opencv\install\bin\;
 * C:\boost\install\lib\;
-* C:\Program Files\MATLAB\R2012b\bin\win64
+* C:\Program Files\MATLAB\R2012b\bin\win64;
 
-Probably: (System path)
+Probably:
 C:\Program Files\HDF_Group\HDF5\1.8.10\bin
 
 
