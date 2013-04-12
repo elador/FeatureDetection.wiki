@@ -12,7 +12,7 @@ $git checkout refact
 
 $cd ..
 
-$sudo apt-get install libboost-all-dev libboost-random-dev libopencv-dev
+$sudo apt-get install libboost1.48-all-dev libopencv-dev
 
 $mkdir build && cd build
 
@@ -32,8 +32,21 @@ edit /home/patrik/ffd/FeatureDetection/initial_cache.cmake, set
 
 set( MATLAB_ROOT     "/home/patrik/MCR/v81"    CACHE STRING "Matlab search location" ) # Linux
 
-$cmake -C ../../FeatureDetection/initial_cache.cmake -D CMAKE_BUILD_TYPE=Debug ../../FeatureDetection/
+sudo add-apt-repository ppa:ubuntu-toolchain-r/test
 
+sudo apt-get update
+
+sudo apt-get install gcc-4.8
+
+sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.8 20
+
+sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-4.8 20
+
+sudo update-alternatives --config gcc
+
+sudo update-alternatives --config g++
+
+$cmake -C ../../FeatureDetection/initial_cache.cmake -D CMAKE_BUILD_TYPE=Debug ../../FeatureDetection/
 
 
 ## Notes
