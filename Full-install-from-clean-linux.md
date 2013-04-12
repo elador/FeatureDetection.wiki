@@ -74,6 +74,13 @@ run `./adaptiveTrackingApp -c path_to_default.cfg -d 0`
 
 Edit detector-paths in file path_to_default.cfg!
 
+## Also make a _release_ build:
+`$cd ~/ffd/build && mkdir Release && cd Release`
+
+`$cmake -C ../../FeatureDetection/initial_cache.cmake -D CMAKE_BUILD_TYPE=Release ../../FeatureDetection/`
+
+Continue as described above for Debug-build.
+
 ### OpenCV from source: SKIP this for now, 2.3.1 from REPO works!!!
 
 `mkdir ~/opencv && cd ~/opencv`
