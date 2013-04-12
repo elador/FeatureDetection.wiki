@@ -12,7 +12,7 @@ $git checkout refact
 
 $cd ..
 
-$sudo apt-get install libboost-dev libopencv-dev
+$sudo apt-get install libboost-all-dev libopencv-dev
 
 $mkdir build && cd build
 
@@ -21,3 +21,6 @@ $mkdir Debug && cd Debug
 $cp ../../FeatureDetection/initial_cache.cmake.template ../../FeatureDetection/initial_cache.cmake
 
 $cmake -C ../../FeatureDetection/initial_cache.cmake -D CMAKE_BUILD_TYPE=Debug ../../FeatureDetection/
+
+$http://www.mathworks.co.uk/products/compiler/mcr/
+
