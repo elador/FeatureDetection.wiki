@@ -1,62 +1,68 @@
 ##  Installation instructions for the whole software framework, including a first run example, for a clean ubuntu 12.04 installation (64bit)
 
-### git & cmake
+### Dependencies from repo: git, cmake, opencv, boost
 
-> $sudo apt-get install git git-cola cmake cmake-qt-gui
+`$sudo apt-get install git git-cola cmake cmake-qt-gui libboost1.48-all-dev libopencv-dev`
 
-$cd ~ && mkdir ffd && cd ffd
+### The FeatureDetection library
 
-$git clone https://github.com/elador/FeatureDetection.git
+`$cd ~ && mkdir ffd && cd ffd`
 
-$cd FeatureDetection
+`$git clone https://github.com/elador/FeatureDetection.git`
 
-$git checkout refact
+`$cd FeatureDetection`
 
-$cd ..
+`$git checkout refact`
 
-$sudo apt-get install libboost1.48-all-dev libopencv-dev
+`$cd ..`
 
-$mkdir build && cd build
+`$mkdir build && cd build`
 
-$mkdir Debug && cd Debug
+`$mkdir Debug && cd Debug`
 
-$cp ../../FeatureDetection/initial_cache.cmake.template ../../FeatureDetection/initial_cache.cmake
+`$cp ../../FeatureDetection/initial_cache.cmake.template ../../FeatureDetection/initial_cache.cmake`
+
+### Dependency: Matlab compiler runtime
 
 DL v2013, 64bit: http://www.mathworks.co.uk/products/compiler/mcr/
 
-$unzip MCR_R2013a_glnxa64_installer.zip
+`$unzip MCR_R2013a_glnxa64_installer.zip`
 
-$./install
+`$./install`
 
 Install to /home/patrik/MCR. Could possible also install into system, but UNTESTED ATM.
 
 edit /home/patrik/ffd/FeatureDetection/initial_cache.cmake, set
 
-set( MATLAB_ROOT     "/home/patrik/MCR/v81"    CACHE STRING "Matlab search location" ) # Linux
+> set( MATLAB_ROOT     "/home/patrik/MCR/v81"    CACHE STRING "Matlab search location" ) # Linux
 
-sudo add-apt-repository ppa:ubuntu-toolchain-r/test
+### Update to gcc 4.7 or better 4.8:
 
-sudo apt-get update
+`sudo add-apt-repository ppa:ubuntu-toolchain-r/test`
 
-sudo apt-get install gcc-4.8 g++-4.8
+`sudo apt-get update`
 
-sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.8 20
+`sudo apt-get install gcc-4.8 g++-4.8`
 
-sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-4.8 20
+`sudo update-alternatives --install /usr/bin/gcc gcc /usr/bin/gcc-4.8 20`
 
-sudo update-alternatives --config gcc
+`sudo update-alternatives --install /usr/bin/g++ g++ /usr/bin/g++-4.8 20`
 
-sudo update-alternatives --config g++
+`sudo update-alternatives --config gcc`
 
-$cmake -C ../../FeatureDetection/initial_cache.cmake -D CMAKE_BUILD_TYPE=Debug ../../FeatureDetection/
+`sudo update-alternatives --config g++`
 
-$make VERBOSE=1
+### Build our software!
+
+`$cmake -C ../../FeatureDetection/initial_cache.cmake -D CMAKE_BUILD_TYPE=Debug ../../FeatureDetection/`
+
+`$make VERBOSE=1`
 
 ### Temporary fix for the compile error:
 
 Now the build fails... manually
 
-cd adaptiveTrackingApp
+`cd adaptiveTrackingApp`
 
 manually copy the gcc-command that fails, paste it, and add "-lLogging" at the end of the command. 
 
@@ -64,21 +70,21 @@ If you also want to build ffpDetectApp, add "-lboost_filesystem -lmat -lopencv_h
 
 **FINISHED!**
 
-run ./adaptiveTrackingApp -c path_to_default.cfg -d 0
+run `./adaptiveTrackingApp -c path_to_default.cfg -d 0`
 
 Edit detector-paths in file path_to_default.cfg!
 
 ### OpenCV from source: SKIP this for now, 2.3.1 from REPO works!!!
 
-mkdir ~/opencv && cd ~/opencv
+`mkdir ~/opencv && cd ~/opencv`
 
-ffmpeg libgstreamer0.10-dev libgtkglext1-dev libgstreamer-plugins-base0.10-dev libgstreamer0.10-0-dbg libv4l-dev
+`sudo apt-get install ffmpeg libgstreamer0.10-dev libgtkglext1-dev libgstreamer-plugins-base0.10-dev libgstreamer0.10-0-dbg libv4l-dev`
 
-git clone git://github.com/Itseez/opencv.git
+`git clone git://github.com/Itseez/opencv.git`
 
-mkdir build && cd build
+`mkdir build && cd build`
 
-cmake-gui ../opencv
+`cmake-gui ../opencv`
 
 Hit "Configure" a few times
 
@@ -96,9 +102,7 @@ edit /home/patrik/ffd/FeatureDetection/initial_cache.cmake, set
 set( OpenCV_DIR   "/home/patrik/opencv/install/share/OpenCV"   CACHE STRING "OpenCV config dir, where OpenCVConfig.cmake can be found" ) # Linux, openCV from git (self-built)
 
 
-
-
-## Notes
+## REQUIRED VERSIONS
 Boost 1.48.0 works
 
 opencv 2.3.1 seems to work
