@@ -68,6 +68,10 @@ Hit "Generate".
 
 Goto console and "make", "make install".
 
+edit /home/patrik/ffd/FeatureDetection/initial_cache.cmake, set
+
+set( OpenCV_DIR   "/home/patrik/opencv/install/share/OpenCV"   CACHE STRING "OpenCV config dir, where OpenCVConfig.cmake can be found" ) # Linux, openCV from git (self-built)
+
 $cmake -C ../../FeatureDetection/initial_cache.cmake -D CMAKE_BUILD_TYPE=Debug ../../FeatureDetection/
 
 
