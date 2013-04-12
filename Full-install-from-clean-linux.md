@@ -46,6 +46,27 @@ sudo update-alternatives --config gcc
 
 sudo update-alternatives --config g++
 
+$cmake -C ../../FeatureDetection/initial_cache.cmake -D CMAKE_BUILD_TYPE=Debug ../../FeatureDetection/
+
+$make VERBOSE=1
+
+### Temporary fix for the compile error:
+
+Now the build fails... manually
+
+cd adaptiveTrackingApp
+
+manually copy the gcc-command that fails, paste it, and add "-lLogging" at the end of the command. 
+
+If you also want to build ffpDetectApp, add "-lboost_filesystem -lmat -lopencv_highgui -L/home/patrik/ffd/build/Release/libLogging -lLogging" 
+
+**FINISHED!**
+
+run ./adaptiveTrackingApp -c path_to_default.cfg -d 0
+
+Edit detector-paths in file path_to_default.cfg!
+
+### OpenCV from source: SKIP this for now, 2.3.1 from REPO works!!!
 
 mkdir ~/opencv && cd ~/opencv
 
@@ -72,12 +93,12 @@ edit /home/patrik/ffd/FeatureDetection/initial_cache.cmake, set
 
 set( OpenCV_DIR   "/home/patrik/opencv/install/share/OpenCV"   CACHE STRING "OpenCV config dir, where OpenCVConfig.cmake can be found" ) # Linux, openCV from git (self-built)
 
-$cmake -C ../../FeatureDetection/initial_cache.cmake -D CMAKE_BUILD_TYPE=Debug ../../FeatureDetection/
+
 
 
 ## Notes
 Boost 1.48.0 works
 
-opencv 2.3.1 seems to work?
+opencv 2.3.1 seems to work
 
 g++ 4.7.2 (4.8 also ok)
