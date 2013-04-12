@@ -54,6 +54,8 @@ edit /home/patrik/ffd/FeatureDetection/initial_cache.cmake, set
 
 ### Build our software!
 
+At this point, you could edit ~/ffd/FeatureDetection/CMakeLists.txt to only build the apps you need.
+
 `$cmake -C ../../FeatureDetection/initial_cache.cmake -D CMAKE_BUILD_TYPE=Debug ../../FeatureDetection/`
 
 `$make VERBOSE=1`
