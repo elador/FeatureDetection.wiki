@@ -12,7 +12,7 @@ $git checkout refact
 
 $cd ..
 
-$sudo apt-get install libboost-all-dev libopencv-dev
+$sudo apt-get install libboost-all-dev libboost-random-dev libopencv-dev
 
 $mkdir build && cd build
 
@@ -35,3 +35,9 @@ set
 set( MATLAB_ROOT     "/home/patrik/MCR/v81"    CACHE STRING "Matlab search location" ) # Linux
 
 $cmake -C ../../FeatureDetection/initial_cache.cmake -D CMAKE_BUILD_TYPE=Debug ../../FeatureDetection/
+
+
+
+## Notes
+Boost 1.46.1 works
+opencv 2.3.1 ?
