@@ -20,7 +20,18 @@ $mkdir Debug && cd Debug
 
 $cp ../../FeatureDetection/initial_cache.cmake.template ../../FeatureDetection/initial_cache.cmake
 
+$DL v2013, 64bit: http://www.mathworks.co.uk/products/compiler/mcr/
+
+$unzip MCR_R2013a_glnxa64_installer.zip
+
+$./install
+
+$Install to /home/patrik/MCR. Could possible also install into system, but UNTESTED ATM.
+
+$edit /home/patrik/ffd/FeatureDetection/initial_cache.cmake
+
+set
+
+set( MATLAB_ROOT     "/home/patrik/MCR/v81"    CACHE STRING "Matlab search location" ) # Linux
+
 $cmake -C ../../FeatureDetection/initial_cache.cmake -D CMAKE_BUILD_TYPE=Debug ../../FeatureDetection/
-
-$http://www.mathworks.co.uk/products/compiler/mcr/
-
