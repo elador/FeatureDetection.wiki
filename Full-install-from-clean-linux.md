@@ -51,5 +51,7 @@ $cmake -C ../../FeatureDetection/initial_cache.cmake -D CMAKE_BUILD_TYPE=Debug .
 
 ## Notes
 Boost 1.48.0 works
+
 opencv 2.3.1 seems to work
+
 g++ 4.7.2 (4.8 also ok)
