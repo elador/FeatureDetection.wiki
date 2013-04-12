@@ -58,17 +58,7 @@ At this point, you could edit ~/ffd/FeatureDetection/CMakeLists.txt to only buil
 
 `$cmake -C ../../FeatureDetection/initial_cache.cmake -D CMAKE_BUILD_TYPE=Debug ../../FeatureDetection/`
 
-`$make VERBOSE=1`
-
-### Temporary fix for the compile error:
-
-Now the build fails... manually
-
-`cd adaptiveTrackingApp`
-
-manually copy the gcc-command that fails, paste it, and add "-lLogging" at the end of the command. 
-
-If you also want to build ffpDetectApp, add "-lboost_filesystem -lmat -lopencv_highgui -L/home/patrik/ffd/build/Release/libLogging -lLogging" 
+`$make`
 
 **FINISHED!**
 
