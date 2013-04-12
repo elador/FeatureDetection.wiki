@@ -55,6 +55,8 @@ mkdir build && cd build
 
 cmake-gui ../opencv
 
+Hit "Configure" a few times
+
 CMAKE_INSTALL_PREFIX to /home/patrik/opencv/install/
 EXECUTABLE_OUTPUT_PATH to /home/patrik/opencv/install/bin/
 OPENCV_CONFIG_FILE_INCLUDE_DIR to /home/patrik/opencv/install
