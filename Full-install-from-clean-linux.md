@@ -49,6 +49,8 @@ sudo update-alternatives --config g++
 
 mkdir ~/opencv && cd ~/opencv
 
+ffmpeg libgstreamer0.10-dev libgtkglext1-dev libgstreamer-plugins-base0.10-dev libgstreamer0.10-0-dbg libv4l-dev
+
 git clone git://github.com/Itseez/opencv.git
 
 mkdir build && cd build
@@ -60,6 +62,7 @@ Hit "Configure" a few times
 CMAKE_INSTALL_PREFIX to /home/patrik/opencv/install/
 EXECUTABLE_OUTPUT_PATH to /home/patrik/opencv/install/bin/
 OPENCV_CONFIG_FILE_INCLUDE_DIR to /home/patrik/opencv/install
+CMAKE_BUILD_TYPE release, then debug
 
 Hit "Generate".
 
