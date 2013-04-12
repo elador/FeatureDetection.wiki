@@ -61,6 +61,9 @@ CMAKE_INSTALL_PREFIX to /home/patrik/opencv/install/
 EXECUTABLE_OUTPUT_PATH to /home/patrik/opencv/install/bin/
 OPENCV_CONFIG_FILE_INCLUDE_DIR to /home/patrik/opencv/install
 
+Hit "Generate".
+
+Goto console and "make", "make install".
 
 $cmake -C ../../FeatureDetection/initial_cache.cmake -D CMAKE_BUILD_TYPE=Debug ../../FeatureDetection/
 
