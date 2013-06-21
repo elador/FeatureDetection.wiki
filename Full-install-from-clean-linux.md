@@ -32,6 +32,8 @@ DL v2013, 64bit: http://www.mathworks.co.uk/products/compiler/mcr/
 
 Install to /home/patrik/MCR. Could possible also install into system, but UNTESTED ATM.
 
+At the end, the installer says to add some variables to the path. I didn't add them and it works nevertheless, but maybe it's better to do it.
+
 edit /home/patrik/ffd/FeatureDetection/initial_cache.cmake, set
 
 > set( MATLAB_ROOT     "/home/patrik/MCR/v81"    CACHE STRING "Matlab search location" ) # Linux
