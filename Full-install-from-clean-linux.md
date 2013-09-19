@@ -106,6 +106,6 @@ set( OpenCV_DIR   "/home/patrik/opencv/install/share/OpenCV"   CACHE STRING "Ope
 ## REQUIRED VERSIONS
 Boost 1.48.0 works
 
-opencv 2.3.1 seems to work
+opencv 2.3.1 seems to work. I think this is no longer valid, we need a newer one now, e.g. https://launchpad.net/~alexei.colin/+archive/opencv
 
 g++ 4.7.2, 4.8 is prefered!
