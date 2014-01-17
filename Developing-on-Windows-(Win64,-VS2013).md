@@ -19,3 +19,9 @@ ig\cmake\cacheinit.cmake -G "Visual Studio 12 Win64" ..\HDF5-1.8.12\
 
 
 Open question: Compile hdf5 as Release _and_ Debug, put in the same folder, and see what cmake does.
+
+
+
+Remember to close and re-open the console after changing PATH
+
+Clear build-folder after changing Generator, ...sometimes variables
