@@ -24,4 +24,7 @@ Open question: Compile hdf5 as Release _and_ Debug, put in the same folder, and 
 
 Remember to close and re-open the console after changing PATH
 
-Clear build-folder after changing Generator, ...sometimes variables
+del CMakeCache.txt or Clear build-folder after changing Generator, ...sometimes variables
+
+vars get cached...
+
