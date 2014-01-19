@@ -28,3 +28,4 @@ del CMakeCache.txt or Clear build-folder after changing Generator, ...sometimes 
 
 vars get cached...
 
+KinectSDK: might need to restart after instl (because system env var)
