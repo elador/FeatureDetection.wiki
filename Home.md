@@ -2,13 +2,14 @@ Welcome to the FeatureDetection wiki!
 
 ## Installation instructions
 ### Linux
-1. Create a dir for the whole project, e.g. `cd ~ && mkdir ffd && cd ffd`
-2. Checkout the code: `git ...` (e.g. `git clone git://github.com/elador/FeatureDetection.git`). It will create a directory ~/ffd/FeatureDetection/ with all the source files. This is your **source**-directory.
-3. Edit ~/ffd/FeatureDetection/initial_cache.cmake and change the paths to the installed libraries (if necessary).
-4. `mkdir build && cd build`. This is your **build**-directory. We will build the projects in here.
-5. Run `cmake -C ../FeatureDetection/initial_cache.cmake -D CMAKE_BUILD_TYPE=Release ../FeatureDetection`. A Makefile will be built in this directory.
-6. Type `make` to build everything.
-7. Run e.g. `~/ffd/build/ffpDetectApp/ffpDetectApp` or `~/ffd/build/faceTrackingApp/faceTrackingApp -c 0`.
+1. Create a directory for the whole project, e.g. `cd ~ && mkdir ffd && cd ffd`
+2. Checkout the code: `git clone git://github.com/elador/FeatureDetection.git`. It will create a directory ~/ffd/FeatureDetection/ with all the source files. This is your **source**-directory.
+3. Edit copy ~/ffd/FeatureDetection/initial_cache.cmake.template to ~/ffd/FeatureDetection/initial_cache.cmake. If you run into problems while running CMake, you can specify installation paths to the required dependencies here.
+4. Make sure you have all the required dependencies: For Ubuntu 13.10, you would do this: `sudo apt-get install ...`
+5. `mkdir ~/ffd/build && cd ~/ffd/build`. This is your **build**-directory. We will build the projects in here.
+6. Run `cmake -C ../FeatureDetection/initial_cache.cmake -D CMAKE_BUILD_TYPE=Release ../FeatureDetection`. A Makefile will be built in this directory.
+7. Type `make` to build everything.
+8. Run e.g. `~/ffd/build/ffpDetectApp/ffpDetectApp` or `~/ffd/build/faceTrackingApp/faceTrackingApp -c 0`.
 
 Note: In the future, there will be an install command that installs the built libs and programs to some dir like ~/ffd/bin/. This is a TODO.
 
@@ -47,3 +48,10 @@ faceTrackingApp needs libTracking, libFeatureDetection, Matlab (libmat), OpenCV 
 
 ### Random notes
 git-cola is a nice git-GUI for linux.
+
+### Supported Operating Systems and Compilers
+Windows: Visual Studio 2013
+
+Linux: Ubuntu 13.04, 13.10, Fedora X(insert Peter's versionNr), openSUSE 13.1
+
+The software may very likely run on other operating systems, however, some manual configuration or installation of dependencies might be required.
