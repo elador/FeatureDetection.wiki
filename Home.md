@@ -3,8 +3,8 @@ Welcome to the FeatureDetection wiki!
 ## Installation instructions
 ### Linux
 1. Create a directory for the whole project, e.g. `cd ~ && mkdir ffd && cd ffd`
-2. Checkout the code: `git clone git://github.com/elador/FeatureDetection.git`. It will create a directory ~/ffd/FeatureDetection/ with all the source files. This is your **source**-directory.
-3. Edit copy ~/ffd/FeatureDetection/initial_cache.cmake.template to ~/ffd/FeatureDetection/initial_cache.cmake. If you run into problems while running CMake, you can specify installation paths to the required dependencies here.
+2. Checkout the code: `git clone git://github.com/elador/FeatureDetection.git`. It will create a directory _~/ffd/FeatureDetection/_ with all the source files. This is your **source**-directory.
+3. Edit copy _~/ffd/FeatureDetection/initial_cache.cmake.template_ to _~/ffd/FeatureDetection/initial_cache.cmake_. If you run into problems while running CMake, you can specify installation paths to the required dependencies here.
 4. Make sure you have all the required dependencies: For Ubuntu 13.10, you would do this: `sudo apt-get install ...`
 5. `mkdir ~/ffd/build && cd ~/ffd/build`. This is your **build**-directory. We will build the projects in here.
 6. Run `cmake -C ../FeatureDetection/initial_cache.cmake -D CMAKE_BUILD_TYPE=Release ../FeatureDetection`. A Makefile will be built in this directory.
