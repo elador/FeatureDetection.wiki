@@ -35,7 +35,7 @@ OpenCV: Download the latest OpenCV binaries on http://opencv.org/.
 
 
 ### Optional dependencies
-Some features need Qt5, HDF5, BLAS, Eigen, the Matlab Compiler Runtime or the MS Kinect SDK. They can be enabled on demand in `initial_cache.cmake`.
+Some features need Qt5, HDF5, BLAS, Eigen, the Matlab Compiler Runtime or the MS Kinect SDK. They can be enabled on demand in `initial_cache.cmake`. They are not required and you only need them for special functionality.
 
 ### Random notes
 git-cola is a nice git-GUI for linux.
