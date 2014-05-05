@@ -43,6 +43,6 @@ git-cola is a nice git-GUI for linux.
 ### Supported Operating Systems and Compilers
 Windows: Visual Studio 2013
 
-Linux: Ubuntu 13.04, 13.10, Fedora X(insert Peter's versionNr), openSUSE 13.1
+Linux: Ubuntu 13.04, 13.10, Fedora 18, openSUSE 13.1
 
 The software may very likely run on other operating systems, however, some manual configuration or installation of dependencies might be required.
