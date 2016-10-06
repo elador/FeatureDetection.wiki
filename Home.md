@@ -1,5 +1,16 @@
 Welcome to the FeatureDetection wiki!
 
+## Dependencies
+
+### Required dependencies
+- CMake
+- Boost (including system and filesystem)
+- OpenCV 2 (including nonfree)
+- Eigen 3
+
+### Optional dependencies
+Some features need Qt5, HDF5, BLAS, Eigen, the Matlab Compiler Runtime or the MS Kinect SDK. They can be enabled on demand in `initial_cache.cmake`. They are not required and you only need them for special functionality.
+
 ## Installation instructions
 ### Linux
 1. Create a directory for the whole project, e.g. `cd ~ && mkdir ffd && cd ffd`
@@ -32,10 +43,6 @@ CMake: Install cmake from here: http://www.cmake.org/cmake/resources/software.ht
 Boost: Download the newest boost binaries here: sourceforge.net/projects/boost/files/boost-binaries/ Choose the one that ends with _msvc-12.0-64.exe_.
 
 OpenCV: Download the latest OpenCV binaries on http://opencv.org/.
-
-
-### Optional dependencies
-Some features need Qt5, HDF5, BLAS, Eigen, the Matlab Compiler Runtime or the MS Kinect SDK. They can be enabled on demand in `initial_cache.cmake`. They are not required and you only need them for special functionality.
 
 ### Random notes
 git-cola is a nice git-GUI for linux.
